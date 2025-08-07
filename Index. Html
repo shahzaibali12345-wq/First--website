@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warp3D - Play Awesome 3D Games</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #000000; /* black background */
+      color: white;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-align: center;
+    }
+    header {
+      padding: 30px;
+      background: #111111;
+      font-size: 2em;
+    }
+    .game-list {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 50px 20px;
+    }
+    .game-card {
+      background: #1e1e1e;
+      padding: 20px;
+      border-radius: 15px;
+      width: 250px;
+      transition: transform 0.3s;
+    }
+    .game-card:hover {
+      transform: scale(1.05);
+    }
+    .game-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .game-card h3 {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>🌌 Warp3D - Explore the World of 3D Games</header>
+
+  <section class="game-list">
+    <div class="game-card">
+      <img src="https://via.placeholder.com/250x140.png?text=Game+1" alt="Game 1">
+      <h3>Space Battle</h3>
+      <p>Fight in outer space with 3D effects.</p>
+    </div>
+
+    <div class="game-card">
+      <img src="https://via.placeholder.com/250x140.png?text=Game+2" alt="Game 2">
+      <h3>Car Racer 3D</h3>
+      <p>Fast-paced racing experience.</p>
+    </div>
+
+    <div class="game-card">
+      <img src="https://via.placeholder.com/250x140.png?text=Game+3" alt="Game 3">
+      <h3>Zombie Shooter</h3>
+      <p>Shoot zombies in a 3D world.</p>
+    </div>
+  </section>
+</body>
+</html>
